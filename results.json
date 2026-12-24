@@ -1,89 +1,37 @@
 {
   "issues": [
     {
-      "repo": "FreeCAD/FreeCAD",
-      "stars": 36851,
-      "language": "C++",
-      "merge_rate": 78,
-      "median_merge_days": 9.1,
+      "repo": "mattermost/mattermost",
+      "stars": 39944,
+      "language": "TypeScript",
+      "merge_rate": 100,
+      "median_merge_days": 2.4,
       "warnings": [],
-      "score": 90,
-      "good_first_issue": true,
-      "title": "PartDesign: Deleting a body that consists of a Boolean operation between two other bodies also deletes all the nested bodies.",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/35132",
-      "age_days": 5,
+      "score": 88,
+      "good_first_issue": false,
+      "title": "[Docs]: Upgrade Server",
+      "url": "https://github.com/mattermost/mattermost/issues/41095",
+      "age_days": 8,
       "comments": 0,
       "why": [
-        "Mod: Part Design, Good first issue",
-        "this week"
-      ]
-    },
-    {
-      "repo": "FreeCAD/FreeCAD",
-      "stars": 36851,
-      "language": "C++",
-      "merge_rate": 78,
-      "median_merge_days": 9.1,
-      "warnings": [],
-      "score": 87,
-      "good_first_issue": true,
-      "title": "Error when creating arc concentric with circle: Redundant constraint is not an autoconstraint. No autoconstraints or additional constraints were added. Please report.",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/35129",
-      "age_days": 6,
-      "comments": 4,
-      "why": [
-        "Topic: User Interface, Mod: Sketcher, Good first issue",
-        "this week"
-      ]
-    },
-    {
-      "repo": "PipedreamHQ/pipedream",
-      "stars": 11814,
-      "language": "JavaScript",
-      "merge_rate": 43,
-      "median_merge_days": 3.4,
-      "warnings": [],
-      "score": 68,
-      "good_first_issue": true,
-      "title": "[ACTION]",
-      "url": "https://github.com/PipedreamHQ/pipedream/issues/22674",
-      "age_days": 26,
-      "comments": 0,
-      "why": [
-        "enhancement, help wanted, good first issue"
-      ]
-    },
-    {
-      "repo": "PipedreamHQ/pipedream",
-      "stars": 11814,
-      "language": "JavaScript",
-      "merge_rate": 43,
-      "median_merge_days": 3.4,
-      "warnings": [],
-      "score": 65,
-      "good_first_issue": true,
-      "title": "[ACTION] Zoho Mail: Expand MCP & action coverage for full browser-parity mailbox management",
-      "url": "https://github.com/PipedreamHQ/pipedream/issues/22694",
-      "age_days": 24,
-      "comments": 1,
-      "why": [
-        "enhancement, help wanted, good first issue"
+        "kind/documentation",
+        "docs/typo-type task"
       ]
     },
     {
       "repo": "penpot/penpot",
-      "stars": 63700,
+      "stars": 63728,
       "language": "Clojure",
-      "merge_rate": 100,
+      "merge_rate": 82,
       "median_merge_days": 1.5,
       "warnings": [
         "has AI policy - read CONTRIBUTING"
       ],
-      "score": 88,
+      "score": 82,
       "good_first_issue": false,
       "title": "Documentation says PENPOT_VERSION is latest by default, but this conradicts docker-compose, where it is a static one",
       "url": "https://github.com/penpot/penpot/issues/13744",
-      "age_days": 11,
+      "age_days": 12,
       "comments": 0,
       "why": [
         "self hosted, docs",
@@ -91,27 +39,8 @@
       ]
     },
     {
-      "repo": "thesysdev/openui",
-      "stars": 24952,
-      "language": "TypeScript",
-      "merge_rate": 80,
-      "median_merge_days": 0.5,
-      "warnings": [],
-      "score": 86,
-      "good_first_issue": false,
-      "title": "Docs: a Hopscotch cookbook for the self-hosted starter",
-      "url": "https://github.com/thesysdev/openui/issues/2061",
-      "age_days": 0,
-      "comments": 0,
-      "why": [
-        "documentation",
-        "docs/typo-type task",
-        "this week"
-      ]
-    },
-    {
       "repo": "jarrodwatts/claude-hud",
-      "stars": 29436,
+      "stars": 29439,
       "language": "JavaScript",
       "merge_rate": 90,
       "median_merge_days": 0.0,
@@ -120,7 +49,7 @@
       "good_first_issue": false,
       "title": "Docs: a short animated demo for the top of the README?",
       "url": "https://github.com/jarrodwatts/claude-hud/issues/925",
-      "age_days": 8,
+      "age_days": 9,
       "comments": 3,
       "why": [
         "documentation, enhancement",
@@ -128,118 +57,414 @@
       ]
     },
     {
-      "repo": "FlashML-org/FreeToken",
-      "stars": 18136,
-      "language": "Python",
-      "merge_rate": 58,
-      "median_merge_days": 3.8,
+      "repo": "thesysdev/openui",
+      "stars": 25161,
+      "language": "TypeScript",
+      "merge_rate": 67,
+      "median_merge_days": 0.4,
       "warnings": [],
-      "score": 73,
+      "score": 81,
       "good_first_issue": false,
-      "title": "docs: compare unified and per-layer MoE caches at a fixed slot budget in the decode guide",
-      "url": "https://github.com/FlashML-org/FreeToken/issues/1072",
-      "age_days": 4,
+      "title": "Docs: a Hopscotch cookbook for the self-hosted starter",
+      "url": "https://github.com/thesysdev/openui/issues/2061",
+      "age_days": 1,
       "comments": 0,
       "why": [
-        "documentation, feature",
+        "documentation",
         "docs/typo-type task",
         "this week"
       ]
     },
     {
-      "repo": "rook/rook",
-      "stars": 13745,
-      "language": "Go",
-      "merge_rate": 85,
-      "median_merge_days": 0.2,
-      "warnings": [],
-      "score": 73,
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 81,
       "good_first_issue": false,
-      "title": "Bucket notifications guide puts the Kafka Secret in a different namespace from its topic",
-      "url": "https://github.com/rook/rook/issues/18978",
-      "age_days": 14,
+      "title": "[docs] Document root logger interpolation and process error logging",
+      "url": "https://github.com/backstage/backstage/issues/37575",
+      "age_days": 11,
       "comments": 0,
       "why": [
-        "bug, docs, object"
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
       ]
     },
     {
-      "repo": "penpot/penpot",
-      "stars": 63700,
-      "language": "Clojure",
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 81,
+      "good_first_issue": false,
+      "title": "[docs] Document root logger breaking changes",
+      "url": "https://github.com/backstage/backstage/issues/37564",
+      "age_days": 12,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 81,
+      "good_first_issue": false,
+      "title": "[docs] Root logger no longer interpolates printf-style messages",
+      "url": "https://github.com/backstage/backstage/issues/37543",
+      "age_days": 13,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "stars": 17207,
+      "language": "Rust",
       "merge_rate": 100,
-      "median_merge_days": 1.5,
+      "median_merge_days": 0.7,
+      "warnings": [],
+      "score": 80,
+      "good_first_issue": false,
+      "title": "The download terms never say the fetched file is a third party's converted copy of the author's checkpoint",
+      "url": "https://github.com/storytold/lightcraft/issues/6200",
+      "age_days": 5,
+      "comments": 1,
+      "why": [
+        "documentation, autocraft-followup, infra",
+        "this week"
+      ]
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "stars": 55551,
+      "language": "Rust",
+      "merge_rate": 100,
+      "median_merge_days": 1.7,
+      "warnings": [],
+      "score": 80,
+      "good_first_issue": false,
+      "title": "OVERSIGHT ??   Direct download links must be prominent on the README.md homepage",
+      "url": "https://github.com/storytold/craft-anything/issues/2858",
+      "age_days": 15,
+      "comments": 1,
+      "why": [
+        "documentation, priority: low",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "stars": 69019,
+      "language": "Python",
+      "merge_rate": 84,
+      "median_merge_days": 6.0,
+      "warnings": [],
+      "score": 79,
+      "good_first_issue": false,
+      "title": "[Docs]: Update the OpenAI API model shown in the provider setup guide",
+      "url": "https://github.com/HKUDS/DeepTutor/issues/3875",
+      "age_days": 2,
+      "comments": 1,
+      "why": [
+        "documentation",
+        "docs/typo-type task",
+        "this week"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Root logger interpolation and process handler changes",
+      "url": "https://github.com/backstage/backstage/issues/37366",
+      "age_days": 17,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Document root logger metadata argument and process handler behavior",
+      "url": "https://github.com/backstage/backstage/issues/37345",
+      "age_days": 18,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Document root logger interpolation and process handler behavior",
+      "url": "https://github.com/backstage/backstage/issues/37303",
+      "age_days": 20,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Document root logger migration from Winston behaviors",
+      "url": "https://github.com/backstage/backstage/issues/37285",
+      "age_days": 21,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Document root logger interpolation and exception handling changes",
+      "url": "https://github.com/backstage/backstage/issues/37257",
+      "age_days": 22,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 76,
+      "good_first_issue": false,
+      "title": "[docs] Root logger message arguments and exception handling",
+      "url": "https://github.com/backstage/backstage/issues/37227",
+      "age_days": 23,
+      "comments": 0,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "upstash/context7",
+      "stars": 66902,
+      "language": "TypeScript",
+      "merge_rate": 45,
+      "median_merge_days": 0.0,
+      "warnings": [],
+      "score": 74,
+      "good_first_issue": false,
+      "title": "[Docs]: https://context7.com/websites/frappe_io_framework",
+      "url": "https://github.com/upstash/context7/issues/4334",
+      "age_days": 1,
+      "comments": 0,
+      "why": [
+        "documentation",
+        "docs/typo-type task",
+        "this week"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
       "warnings": [
         "has AI policy - read CONTRIBUTING"
       ],
       "score": 73,
       "good_first_issue": false,
-      "title": "Clarify how profile identifiers are handled in anonymous telemetry",
-      "url": "https://github.com/penpot/penpot/issues/13317",
-      "age_days": 28,
-      "comments": 0,
+      "title": "[docs] Document root logger metadata and process error logging",
+      "url": "https://github.com/backstage/backstage/issues/37328",
+      "age_days": 19,
+      "comments": 1,
       "why": [
-        "self hosted, docs"
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
       ]
     },
     {
-      "repo": "CherryHQ/cherry-studio",
-      "stars": 54734,
+      "repo": "backstage/backstage",
+      "stars": 35119,
       "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 73,
+      "good_first_issue": false,
+      "title": "[docs] document catalog location update permissions",
+      "url": "https://github.com/backstage/backstage/issues/37214",
+      "age_days": 24,
+      "comments": 1,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 73,
+      "good_first_issue": false,
+      "title": "[docs] Document case sensitivity of OIDC URL patterns",
+      "url": "https://github.com/backstage/backstage/issues/37202",
+      "age_days": 26,
+      "comments": 1,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 73,
+      "good_first_issue": false,
+      "title": "[docs] Document scaffolder review step masking",
+      "url": "https://github.com/backstage/backstage/issues/37191",
+      "age_days": 27,
+      "comments": 1,
+      "why": [
+        "agentic-workflows, documentation, automation",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "stars": 17207,
+      "language": "Rust",
       "merge_rate": 100,
-      "median_merge_days": 0.0,
+      "median_merge_days": 0.7,
       "warnings": [],
       "score": 70,
       "good_first_issue": false,
-      "title": "Web Search: Propose StepFun text-to-image search specification",
-      "url": "https://github.com/CherryHQ/cherry-studio/issues/25364",
-      "age_days": 28,
+      "title": "Check here first: known issues",
+      "url": "https://github.com/storytold/lightcraft/issues/4848",
+      "age_days": 26,
+      "comments": 3,
+      "why": [
+        "documentation, priority: high"
+      ]
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "stars": 69019,
+      "language": "Python",
+      "merge_rate": 84,
+      "median_merge_days": 6.0,
+      "warnings": [],
+      "score": 69,
+      "good_first_issue": false,
+      "title": "[Feature Request]: Publish docs previews for PRs from forks",
+      "url": "https://github.com/HKUDS/DeepTutor/issues/3045",
+      "age_days": 25,
+      "comments": 1,
+      "why": [
+        "documentation, enhancement, ci",
+        "docs/typo-type task"
+      ]
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "stars": 69019,
+      "language": "Python",
+      "merge_rate": 84,
+      "median_merge_days": 6.0,
+      "warnings": [],
+      "score": 69,
+      "good_first_issue": false,
+      "title": "[Docs] Track documentation site automation (CI gates, deploy, Starlight upgrade)",
+      "url": "https://github.com/HKUDS/DeepTutor/issues/2942",
+      "age_days": 29,
       "comments": 2,
       "why": [
-        "docs, tracking"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 69,
-      "good_first_issue": false,
-      "title": "Clarify COUNT(unknown) keyword resolution and refresh the DataFusion aggregate examples",
-      "url": "https://github.com/hydra-db/hydradb/issues/486",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "docs/typo-type task",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 69,
-      "good_first_issue": false,
-      "title": "Make the native degree example runnable and clarify what degree and path rows count",
-      "url": "https://github.com/hydra-db/hydradb/issues/467",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "docs/typo-type task",
-        "this week"
+        "documentation, ci",
+        "docs/typo-type task"
       ]
     },
     {
       "repo": "google/elephant-goldfish-model",
-      "stars": 28038,
+      "stars": 28156,
       "language": "Python",
       "merge_rate": 86,
       "median_merge_days": 2.5,
@@ -248,52 +473,51 @@
       "good_first_issue": false,
       "title": "Install Antigravity from the allowlisted release runtime",
       "url": "https://github.com/google/elephant-goldfish-model/issues/659",
-      "age_days": 15,
+      "age_days": 16,
       "comments": 0,
       "why": [
         "docs, harness, release"
       ]
     },
     {
-      "repo": "PrefectHQ/fastmcp",
-      "stars": 29093,
-      "language": "Python",
-      "merge_rate": 41,
-      "median_merge_days": 8.5,
-      "warnings": [],
+      "repo": "penpot/penpot",
+      "stars": 63728,
+      "language": "Clojure",
+      "merge_rate": 82,
+      "median_merge_days": 1.5,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
       "score": 67,
       "good_first_issue": false,
-      "title": "Docs: Permit.io page links to an archived repository and describes permit-fastmcp 0.1.x",
-      "url": "https://github.com/PrefectHQ/fastmcp/issues/7669",
-      "age_days": 0,
+      "title": "Clarify how profile identifiers are handled in anonymous telemetry",
+      "url": "https://github.com/penpot/penpot/issues/13317",
+      "age_days": 29,
       "comments": 0,
       "why": [
-        "documentation, auth, needs:triage",
-        "docs/typo-type task",
-        "this week"
+        "self hosted, docs"
       ]
     },
     {
-      "repo": "fastify/fastify",
-      "stars": 37559,
-      "language": "JavaScript",
-      "merge_rate": 50,
-      "median_merge_days": 0.1,
+      "repo": "HKUDS/DeepTutor",
+      "stars": 69019,
+      "language": "Python",
+      "merge_rate": 84,
+      "median_merge_days": 6.0,
       "warnings": [],
-      "score": 66,
+      "score": 67,
       "good_first_issue": false,
-      "title": "reply.send() stopped resolving for cancelled streams in 5.12.9",
-      "url": "https://github.com/fastify/fastify/issues/7396",
-      "age_days": 5,
+      "title": "[Bug]: Connected Hermes agent starts with an empty working directory, so files it creates are not found by the chat",
+      "url": "https://github.com/HKUDS/DeepTutor/issues/3626",
+      "age_days": 9,
       "comments": 0,
       "why": [
-        "documentation",
-        "this week"
+        "bug, documentation, backend"
       ]
     },
     {
       "repo": "google/elephant-goldfish-model",
-      "stars": 28038,
+      "stars": 28156,
       "language": "Python",
       "merge_rate": 86,
       "median_merge_days": 2.5,
@@ -302,7 +526,7 @@
       "good_first_issue": false,
       "title": "Officially launch EGM support for OpenCode",
       "url": "https://github.com/google/elephant-goldfish-model/issues/660",
-      "age_days": 15,
+      "age_days": 16,
       "comments": 1,
       "why": [
         "docs, tests, harness"
@@ -310,7 +534,7 @@
     },
     {
       "repo": "google/elephant-goldfish-model",
-      "stars": 28038,
+      "stars": 28156,
       "language": "Python",
       "merge_rate": 86,
       "median_merge_days": 2.5,
@@ -319,26 +543,26 @@
       "good_first_issue": false,
       "title": "Record host support and verification in a data file",
       "url": "https://github.com/google/elephant-goldfish-model/issues/600",
-      "age_days": 20,
+      "age_days": 21,
       "comments": 2,
       "why": [
         "docs, ci"
       ]
     },
     {
-      "repo": "Pumpkin-MC/Pumpkin",
-      "stars": 13375,
-      "language": "Rust",
-      "merge_rate": 47,
-      "median_merge_days": 1.5,
+      "repo": "alibaba/open-code-review",
+      "stars": 60654,
+      "language": "Go",
+      "merge_rate": 53,
+      "median_merge_days": 4.6,
       "warnings": [
         "has AI policy - read CONTRIBUTING"
       ],
-      "score": 64,
+      "score": 62,
       "good_first_issue": false,
-      "title": "suggestion: An HN badge might be good",
-      "url": "https://github.com/Pumpkin-MC/Pumpkin/issues/5094",
-      "age_days": 3,
+      "title": "Add a title",
+      "url": "https://github.com/alibaba/open-code-review/issues/2442",
+      "age_days": 0,
       "comments": 0,
       "why": [
         "documentation",
@@ -346,34 +570,54 @@
       ]
     },
     {
-      "repo": "CherryHQ/cherry-studio",
-      "stars": 54734,
-      "language": "TypeScript",
+      "repo": "akitaonrails/ai-memory",
+      "stars": 17292,
+      "language": "Rust",
       "merge_rate": 100,
-      "median_merge_days": 0.0,
-      "warnings": [],
+      "median_merge_days": 0.2,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
       "score": 62,
       "good_first_issue": false,
-      "title": "[Discussion]: When creating a new agent, I cannot select the run mode, so how do I create a hierarchical model, or plan mode?",
-      "url": "https://github.com/CherryHQ/cherry-studio/issues/26554",
-      "age_days": 18,
-      "comments": 1,
+      "title": "Add Simplified Chinese (zh-CN) support to the built-in web UI",
+      "url": "https://github.com/akitaonrails/ai-memory/issues/2567",
+      "age_days": 25,
+      "comments": 3,
       "why": [
-        "help wanted, discussion, agent"
+        "enhancement, help wanted"
+      ]
+    },
+    {
+      "repo": "upstash/context7",
+      "stars": 66902,
+      "language": "TypeScript",
+      "merge_rate": 45,
+      "median_merge_days": 0.0,
+      "warnings": [],
+      "score": 61,
+      "good_first_issue": false,
+      "title": "[Docs]: GoTipe local createHeadlessEditor is generated as an HTTP POST endpoint",
+      "url": "https://github.com/upstash/context7/issues/3992",
+      "age_days": 22,
+      "comments": 2,
+      "why": [
+        "documentation",
+        "docs/typo-type task"
       ]
     },
     {
       "repo": "typst/typst",
-      "stars": 58050,
+      "stars": 58065,
       "language": "Rust",
-      "merge_rate": 89,
-      "median_merge_days": 55.7,
+      "merge_rate": 83,
+      "median_merge_days": 52.5,
       "warnings": [],
-      "score": 61,
+      "score": 59,
       "good_first_issue": false,
       "title": "Syntax stability: Specify what `@...` and `<...>` accept?",
       "url": "https://github.com/typst/typst/issues/9183",
-      "age_days": 4,
+      "age_days": 5,
       "comments": 1,
       "why": [
         "docs, syntax",
@@ -381,206 +625,46 @@
       ]
     },
     {
-      "repo": "PostgREST/postgrest",
-      "stars": 27801,
-      "language": "Haskell",
-      "merge_rate": 64,
-      "median_merge_days": 0.5,
-      "warnings": [],
-      "score": 60,
-      "good_first_issue": false,
-      "title": "how-to for print debugging SQL functions via RAISE",
-      "url": "https://github.com/PostgREST/postgrest/issues/5445",
-      "age_days": 22,
-      "comments": 0,
-      "why": [
-        "docs"
-      ]
-    },
-    {
-      "repo": "icsharpcode/ILSpy",
-      "stars": 27383,
-      "language": "C#",
-      "merge_rate": 50,
-      "median_merge_days": 5.7,
+      "repo": "backstage/backstage",
+      "stars": 35119,
+      "language": "TypeScript",
+      "merge_rate": 95,
+      "median_merge_days": 8.3,
       "warnings": [
         "has AI policy - read CONTRIBUTING"
       ],
-      "score": 60,
+      "score": 58,
       "good_first_issue": false,
-      "title": "We DO NOT own ilspy dot dev",
-      "url": "https://github.com/icsharpcode/ILSpy/issues/4463",
-      "age_days": 7,
+      "title": "Snyk vulnerability [SNYK-JS-HIGHLIGHTJS-22744612]",
+      "url": "https://github.com/backstage/backstage/issues/37102",
+      "age_days": 30,
       "comments": 0,
       "why": [
-        "Documentation",
-        "this week"
+        "snyk-vulnerability, help wanted"
       ]
     },
     {
-      "repo": "npm/cli",
-      "stars": 10322,
-      "language": "JavaScript",
-      "merge_rate": 45,
-      "median_merge_days": 3.8,
+      "repo": "huggingface/lerobot",
+      "stars": 29659,
+      "language": "Python",
+      "merge_rate": 46,
+      "median_merge_days": 31.3,
       "warnings": [],
-      "score": 59,
+      "score": 56,
       "good_first_issue": false,
-      "title": "[DOCS] Unfinished sentence regarding root cache",
-      "url": "https://github.com/npm/cli/issues/10406",
-      "age_days": 20,
-      "comments": 0,
-      "why": [
-        "Documentation, Priority 3",
-        "docs/typo-type task"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "WAL concurrency probes report file walks and cache hits for an incremental builder that now uses the changelog",
-      "url": "https://github.com/hydra-db/hydradb/issues/504",
-      "age_days": 7,
+      "title": "docs/ux: fresh-user macOS friction log (zero-hardware onboarding & quickstart)",
+      "url": "https://github.com/huggingface/lerobot/issues/5782",
+      "age_days": 4,
       "comments": 1,
       "why": [
-        "bug, documentation",
+        "documentation, question, policies",
+        "docs/typo-type task",
         "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Cypher coverage validator accepts migrated assertions with a null replacement and no required layers",
-      "url": "https://github.com/hydra-db/hydradb/issues/487",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "bug, documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Reconcile node lookup, creation and UNWIND updates in the seeding guide",
-      "url": "https://github.com/hydra-db/hydradb/issues/466",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Update the Cypher compatibility tables to match the WAL-tail fixtures and scalar rules",
-      "url": "https://github.com/hydra-db/hydradb/issues/465",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Link the Unicode TCK divergences and DataFusion baseline to reproducible evidence",
-      "url": "https://github.com/hydra-db/hydradb/issues/464",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Identical consecutive pages can be valid results in the HTTP pagination guide",
-      "url": "https://github.com/hydra-db/hydradb/issues/462",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "hydra-db/hydradb",
-      "stars": 13154,
-      "language": "Rust",
-      "merge_rate": 40,
-      "median_merge_days": 0.4,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "Fix the openCypher TCK reproduction commands and distinguish cases from verdicts",
-      "url": "https://github.com/hydra-db/hydradb/issues/461",
-      "age_days": 7,
-      "comments": 1,
-      "why": [
-        "bug, documentation",
-        "this week"
-      ]
-    },
-    {
-      "repo": "FreshRSS/FreshRSS",
-      "stars": 16841,
-      "language": "PHP",
-      "merge_rate": 91,
-      "median_merge_days": 0.1,
-      "warnings": [],
-      "score": 59,
-      "good_first_issue": false,
-      "title": "[BUG] Unread articles by date links can show empty results despite nonzero counts",
-      "url": "https://github.com/FreshRSS/FreshRSS/issues/9665",
-      "age_days": 22,
-      "comments": 1,
-      "why": [
-        "help wanted"
       ]
     },
     {
       "repo": "OAI/OpenAPI-Specification",
-      "stars": 31368,
+      "stars": 31366,
       "language": "Markdown",
       "merge_rate": 71,
       "median_merge_days": 1.8,
@@ -589,193 +673,239 @@
       "good_first_issue": false,
       "title": "[test suite] Pass test cases contain Link targets that do not conform to the spec",
       "url": "https://github.com/OAI/OpenAPI-Specification/issues/5620",
-      "age_days": 15,
+      "age_days": 16,
       "comments": 0,
       "why": [
         "help wanted, tests"
       ]
     },
     {
-      "repo": "typst/typst",
-      "stars": 58050,
-      "language": "Rust",
-      "merge_rate": 89,
-      "median_merge_days": 55.7,
+      "repo": "offa/android-foss",
+      "stars": 11965,
+      "language": "Python",
+      "merge_rate": 63,
+      "median_merge_days": 0.3,
       "warnings": [],
-      "score": 51,
+      "score": 49,
+      "good_first_issue": false,
+      "title": "Request Bare Browser",
+      "url": "https://github.com/offa/android-foss/issues/824",
+      "age_days": 28,
+      "comments": 1,
+      "why": [
+        "help wanted, app-proposal, waiting"
+      ]
+    },
+    {
+      "repo": "typst/typst",
+      "stars": 58065,
+      "language": "Rust",
+      "merge_rate": 83,
+      "median_merge_days": 52.5,
+      "warnings": [],
+      "score": 49,
       "good_first_issue": false,
       "title": "Line/Polygon/Curve positioning is not documented and unintuitive",
       "url": "https://github.com/typst/typst/issues/9125",
-      "age_days": 21,
+      "age_days": 22,
       "comments": 2,
       "why": [
         "docs, visualize"
       ]
     },
     {
-      "repo": "gleam-lang/gleam",
-      "stars": 22142,
-      "language": "Rust",
-      "merge_rate": 60,
-      "median_merge_days": 5.4,
-      "warnings": [],
-      "score": 48,
+      "repo": "rclone/rclone",
+      "stars": 61919,
+      "language": "Go",
+      "merge_rate": 55,
+      "median_merge_days": 10.0,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 46,
       "good_first_issue": false,
-      "title": "Support rename on label shorthand syntax in constant",
-      "url": "https://github.com/gleam-lang/gleam/issues/6582",
-      "age_days": 8,
+      "title": "[feat.] add backend \"OpenList\"",
+      "url": "https://github.com/rclone/rclone/issues/10614",
+      "age_days": 10,
+      "comments": 1,
+      "why": [
+        "enhancement, new backend, help wanted"
+      ]
+    },
+    {
+      "repo": "huggingface/lerobot",
+      "stars": 29659,
+      "language": "Python",
+      "merge_rate": 46,
+      "median_merge_days": 31.3,
+      "warnings": [],
+      "score": 36,
+      "good_first_issue": false,
+      "title": "Community Rust + CUDA runtime (AnvilPi05Policy) for running 3.3B pi0.5 in 323ms on 8GB Jetson Orin Nano",
+      "url": "https://github.com/huggingface/lerobot/issues/5614",
+      "age_days": 20,
       "comments": 2,
       "why": [
-        "help wanted"
-      ]
-    },
-    {
-      "repo": "gleam-lang/gleam",
-      "stars": 22142,
-      "language": "Rust",
-      "merge_rate": 60,
-      "median_merge_days": 5.4,
-      "warnings": [],
-      "score": 48,
-      "good_first_issue": false,
-      "title": "Variable from another alternative pattern is accepted in bit array size",
-      "url": "https://github.com/gleam-lang/gleam/issues/6581",
-      "age_days": 8,
-      "comments": 1,
-      "why": [
-        "help wanted, high priority"
-      ]
-    },
-    {
-      "repo": "gleam-lang/gleam",
-      "stars": 22142,
-      "language": "Rust",
-      "merge_rate": 60,
-      "median_merge_days": 5.4,
-      "warnings": [],
-      "score": 48,
-      "good_first_issue": false,
-      "title": "Constant from another module used in a guard generates invalid JavaScript",
-      "url": "https://github.com/gleam-lang/gleam/issues/6578",
-      "age_days": 8,
-      "comments": 1,
-      "why": [
-        "help wanted, high priority"
-      ]
-    },
-    {
-      "repo": "gleam-lang/gleam",
-      "stars": 22142,
-      "language": "Rust",
-      "merge_rate": 60,
-      "median_merge_days": 5.4,
-      "warnings": [],
-      "score": 43,
-      "good_first_issue": false,
-      "title": "Support multiple concurrent language server instances in a single package",
-      "url": "https://github.com/gleam-lang/gleam/issues/6534",
-      "age_days": 23,
-      "comments": 4,
-      "why": [
-        "help wanted"
+        "documentation, performance, examples"
       ]
     }
   ],
   "readme_typos": [
     {
-      "repo": "Y2Z/monolith",
-      "stars": 15690,
-      "language": "Rust",
+      "repo": "hesreallyhim/awesome-claude-code",
+      "stars": 60662,
+      "language": "Python",
       "merge_rate": 100,
-      "median_merge_days": 1.4,
+      "median_merge_days": 0.0,
       "warnings": [],
       "score": 50,
       "typos": [
         {
-          "line": 4,
-          "word": "fpr",
-          "fix": "for, far, fps"
-        },
-        {
-          "line": 242,
-          "word": "fpr",
-          "fix": "for, far, fps"
-        },
-        {
-          "line": 244,
-          "word": "fpr",
-          "fix": "for, far, fps"
-        },
-        {
-          "line": 244,
-          "word": "fpr",
-          "fix": "for, far, fps"
+          "line": 321,
+          "word": "feautring",
+          "fix": "featuring"
         }
       ]
     },
     {
-      "repo": "kyutai-labs/pocket-tts",
-      "stars": 10722,
-      "language": "Python",
-      "merge_rate": 100,
-      "median_merge_days": 1.2,
+      "repo": "JetBrains/compose-multiplatform",
+      "stars": 19548,
+      "language": "Kotlin",
+      "merge_rate": 96,
+      "median_merge_days": 1.3,
       "warnings": [],
-      "score": 50,
+      "score": 49,
       "typos": [
         {
-          "line": 74,
-          "word": "expresso",
-          "fix": "espresso"
+          "line": 82,
+          "word": "Contibution",
+          "fix": "Contribution"
         }
       ]
     },
     {
-      "repo": "Imbad0202/academic-research-skills",
-      "stars": 61578,
-      "language": "Python",
-      "merge_rate": 95,
+      "repo": "ritchieng/the-incredible-pytorch",
+      "stars": 12671,
+      "language": "",
+      "merge_rate": 97,
+      "median_merge_days": 0.9,
+      "warnings": [],
+      "score": 49,
+      "typos": [
+        {
+          "line": 68,
+          "word": "Programmming",
+          "fix": "Programming"
+        },
+        {
+          "line": 344,
+          "word": "Braket",
+          "fix": "Bracket, Brake"
+        },
+        {
+          "line": 411,
+          "word": "emited",
+          "fix": "emitted"
+        },
+        {
+          "line": 503,
+          "word": "hmtl",
+          "fix": "html"
+        },
+        {
+          "line": 666,
+          "word": "Programmming",
+          "fix": "Programming"
+        },
+        {
+          "line": 708,
+          "word": "emited",
+          "fix": "emitted"
+        }
+      ]
+    },
+    {
+      "repo": "serverless/serverless",
+      "stars": 46932,
+      "language": "JavaScript",
+      "merge_rate": 97,
       "median_merge_days": 0.1,
-      "warnings": [
-        "has AI policy - read CONTRIBUTING"
-      ],
-      "score": 48,
+      "warnings": [],
+      "score": 49,
       "typos": [
         {
-          "line": 31,
-          "word": "FPR",
-          "fix": "FOR, FAR, FPS"
+          "line": 176,
+          "word": "recieving",
+          "fix": "receiving"
         },
         {
-          "line": 35,
-          "word": "FPR",
-          "fix": "FOR, FAR, FPS"
-        },
-        {
-          "line": 385,
-          "word": "STARD",
-          "fix": "START"
+          "line": 398,
+          "word": "capabilites",
+          "fix": "capabilities"
         }
       ]
     },
     {
-      "repo": "sogou/workflow",
-      "stars": 14447,
-      "language": "C++",
+      "repo": "YerongAI/Office-Tool",
+      "stars": 15009,
+      "language": "PowerShell",
+      "merge_rate": 97,
+      "median_merge_days": 0.5,
+      "warnings": [],
+      "score": 49,
+      "typos": [
+        {
+          "line": 65,
+          "word": "Thet",
+          "fix": "They, That, Theft"
+        },
+        {
+          "line": 73,
+          "word": "Nam",
+          "fix": "Name"
+        }
+      ]
+    },
+    {
+      "repo": "PRQL/prql",
+      "stars": 10969,
+      "language": "Rust",
       "merge_rate": 93,
-      "median_merge_days": 0.2,
+      "median_merge_days": 0.1,
       "warnings": [],
       "score": 48,
       "typos": [
         {
-          "line": 114,
-          "word": "build-in",
-          "fix": "built-in"
+          "line": 20,
+          "word": "uery",
+          "fix": "query, very"
+        },
+        {
+          "line": 20,
+          "word": "anguage",
+          "fix": "language"
+        }
+      ]
+    },
+    {
+      "repo": "PHPMailer/PHPMailer",
+      "stars": 22361,
+      "language": "PHP",
+      "merge_rate": 93,
+      "median_merge_days": 0.1,
+      "warnings": [],
+      "score": 48,
+      "typos": [
+        {
+          "line": 143,
+          "word": "re-using",
+          "fix": "reusing"
         }
       ]
     },
     {
       "repo": "EthicalML/awesome-production-machine-learning",
-      "stars": 21180,
+      "stars": 21184,
       "language": "",
       "merge_rate": 93,
       "median_merge_days": 0.8,
@@ -805,29 +935,69 @@
       ]
     },
     {
-      "repo": "itzg/docker-minecraft-server",
-      "stars": 14671,
-      "language": "Shell",
-      "merge_rate": 91,
+      "repo": "meshery/meshery",
+      "stars": 12656,
+      "language": "Go",
+      "merge_rate": 93,
+      "median_merge_days": 0.1,
+      "warnings": [],
+      "score": 48,
+      "typos": [
+        {
+          "line": 231,
+          "word": "aks",
+          "fix": "ask"
+        },
+        {
+          "line": 231,
+          "word": "aks",
+          "fix": "ask"
+        },
+        {
+          "line": 231,
+          "word": "aks",
+          "fix": "ask"
+        }
+      ]
+    },
+    {
+      "repo": "electron/minimal-repro",
+      "stars": 11432,
+      "language": "JavaScript",
+      "merge_rate": 93,
       "median_merge_days": 0.3,
-      "warnings": [
-        "has AI policy - read CONTRIBUTING"
-      ],
+      "warnings": [],
+      "score": 48,
+      "typos": [
+        {
+          "line": 6,
+          "word": "boostrap",
+          "fix": "bootstrap"
+        }
+      ]
+    },
+    {
+      "repo": "Automattic/mongoose",
+      "stars": 27442,
+      "language": "JavaScript",
+      "merge_rate": 92,
+      "median_merge_days": 2.0,
+      "warnings": [],
       "score": 47,
       "typos": [
         {
-          "line": 47,
-          "word": "preferrably",
-          "fix": "preferably"
+          "line": 152,
+          "word": "statics",
+          "fix": "statistics"
         }
       ]
     },
     {
       "repo": "ghostty-org/ghostty",
-      "stars": 65420,
+      "stars": 65444,
       "language": "Zig",
       "merge_rate": 88,
-      "median_merge_days": 0.2,
+      "median_merge_days": 0.1,
       "warnings": [],
       "score": 46,
       "typos": [
@@ -839,103 +1009,8 @@
       ]
     },
     {
-      "repo": "nestjs/awesome-nestjs",
-      "stars": 13227,
-      "language": "",
-      "merge_rate": 87,
-      "median_merge_days": 0.0,
-      "warnings": [],
-      "score": 45,
-      "typos": [
-        {
-          "line": 143,
-          "word": "functionnal",
-          "fix": "functional"
-        },
-        {
-          "line": 247,
-          "word": "ALS",
-          "fix": "ALSO"
-        },
-        {
-          "line": 307,
-          "word": "ntegral",
-          "fix": "integral"
-        },
-        {
-          "line": 307,
-          "word": "ntegral",
-          "fix": "integral"
-        },
-        {
-          "line": 393,
-          "word": "trasports",
-          "fix": "transports"
-        }
-      ]
-    },
-    {
-      "repo": "pipecat-ai/pipecat",
-      "stars": 18119,
-      "language": "Python",
-      "merge_rate": 87,
-      "median_merge_days": 0.4,
-      "warnings": [
-        "has AI policy - read CONTRIBUTING"
-      ],
-      "score": 45,
-      "typos": [
-        {
-          "line": 93,
-          "word": "Rime",
-          "fix": "Rhyme"
-        },
-        {
-          "line": 93,
-          "word": "rime",
-          "fix": "rhyme"
-        },
-        {
-          "line": 95,
-          "word": "Rime",
-          "fix": "Rhyme"
-        },
-        {
-          "line": 95,
-          "word": "rime",
-          "fix": "rhyme"
-        },
-        {
-          "line": 96,
-          "word": "Rime",
-          "fix": "Rhyme"
-        },
-        {
-          "line": 96,
-          "word": "rime",
-          "fix": "rhyme"
-        }
-      ]
-    },
-    {
-      "repo": "windmill-labs/windmill",
-      "stars": 19214,
-      "language": "Rust",
-      "merge_rate": 86,
-      "median_merge_days": 0.3,
-      "warnings": [],
-      "score": 45,
-      "typos": [
-        {
-          "line": 305,
-          "word": "overriden",
-          "fix": "overridden"
-        }
-      ]
-    },
-    {
       "repo": "microsoft/Data-Science-For-Beginners",
-      "stars": 38481,
+      "stars": 38489,
       "language": "Jupyter Notebook",
       "merge_rate": 86,
       "median_merge_days": 0.0,
@@ -950,230 +1025,185 @@
       ]
     },
     {
-      "repo": "oblador/react-native-vector-icons",
-      "stars": 17928,
+      "repo": "storytold/pdfcraft",
+      "stars": 24364,
+      "language": "Rust",
+      "merge_rate": 85,
+      "median_merge_days": 0.1,
+      "warnings": [],
+      "score": 45,
+      "typos": [
+        {
+          "line": 373,
+          "word": "Flate",
+          "fix": "Flat"
+        }
+      ]
+    },
+    {
+      "repo": "sass/sass",
+      "stars": 15401,
       "language": "TypeScript",
-      "merge_rate": 83,
-      "median_merge_days": 0.7,
-      "warnings": [],
-      "score": 44,
-      "typos": [
-        {
-          "line": 58,
-          "word": "Shamin",
-          "fix": "Shaming, Sham in"
-        }
-      ]
-    },
-    {
-      "repo": "dwmkerr/hacker-laws",
-      "stars": 27990,
-      "language": "HTML",
-      "merge_rate": 84,
-      "median_merge_days": 0.3,
-      "warnings": [],
-      "score": 44,
-      "typos": [
-        {
-          "line": 409,
-          "word": "trough",
-          "fix": "through"
-        },
-        {
-          "line": 447,
-          "word": "Wirth",
-          "fix": "With, Worth"
-        },
-        {
-          "line": 853,
-          "word": "Wil",
-          "fix": "Will, Well"
-        },
-        {
-          "line": 1032,
-          "word": "implementors",
-          "fix": "implementers"
-        },
-        {
-          "line": 1215,
-          "word": "appliation",
-          "fix": "application"
-        },
-        {
-          "line": 1228,
-          "word": "electical",
-          "fix": "electrical"
-        }
-      ]
-    },
-    {
-      "repo": "heroiclabs/nakama",
-      "stars": 13931,
-      "language": "Go",
-      "merge_rate": 83,
-      "median_merge_days": 2.7,
-      "warnings": [],
-      "score": 44,
-      "typos": [
-        {
-          "line": 120,
-          "word": "maintainance",
-          "fix": "maintenance"
-        }
-      ]
-    },
-    {
-      "repo": "postcss/autoprefixer",
-      "stars": 22191,
-      "language": "JavaScript",
-      "merge_rate": 77,
-      "median_merge_days": 0.1,
-      "warnings": [],
-      "score": 42,
-      "typos": [
-        {
-          "line": 345,
-          "word": "Brunch",
-          "fix": "Branch"
-        },
-        {
-          "line": 975,
-          "word": "re-declared",
-          "fix": "redeclared"
-        }
-      ]
-    },
-    {
-      "repo": "timqian/chinese-independent-blogs",
-      "stars": 24832,
-      "language": "JavaScript",
-      "merge_rate": 79,
-      "median_merge_days": 0.1,
-      "warnings": [],
-      "score": 42,
-      "typos": [
-        {
-          "line": 306,
-          "word": "dfine",
-          "fix": "define"
-        },
-        {
-          "line": 306,
-          "word": "dfine",
-          "fix": "define"
-        },
-        {
-          "line": 1381,
-          "word": "ofo",
-          "fix": "of"
-        },
-        {
-          "line": 1524,
-          "word": "chancel",
-          "fix": "cancel"
-        },
-        {
-          "line": 1598,
-          "word": "Personel",
-          "fix": "Personnel, Personal"
-        }
-      ]
-    },
-    {
-      "repo": "realidkroo/Mochy-Music",
-      "stars": 10225,
-      "language": "Kotlin",
-      "merge_rate": 73,
-      "median_merge_days": 1.1,
+      "merge_rate": 87,
+      "median_merge_days": 0.8,
       "warnings": [
         "has AI policy - read CONTRIBUTING"
       ],
-      "score": 41,
+      "score": 45,
       "typos": [
         {
-          "line": 102,
-          "word": "doesnt",
-          "fix": "doesn't, does not"
-        },
-        {
-          "line": 256,
-          "word": "extration",
-          "fix": "extraction"
-        },
-        {
-          "line": 284,
-          "word": "apreciate",
-          "fix": "appreciate"
+          "line": 104,
+          "word": "implementor",
+          "fix": "implementer"
         }
       ]
     },
     {
-      "repo": "facebookresearch/seamless_communication",
-      "stars": 11927,
-      "language": "Jupyter Notebook",
-      "merge_rate": 73,
-      "median_merge_days": 2.7,
-      "warnings": [],
-      "score": 41,
-      "typos": [
-        {
-          "line": 167,
-          "word": "foward",
-          "fix": "forward"
-        }
-      ]
-    },
-    {
-      "repo": "microsoft/IoT-For-Beginners",
-      "stars": 17265,
-      "language": "Jupyter Notebook",
-      "merge_rate": 89,
-      "median_merge_days": 3.2,
-      "warnings": [],
-      "score": 41,
-      "typos": [
-        {
-          "line": 32,
-          "word": "te",
-          "fix": "the, be, we, to"
-        }
-      ]
-    },
-    {
-      "repo": "JustVugg/colibri",
-      "stars": 57480,
+      "repo": "DeusData/codebase-memory-mcp",
+      "stars": 50344,
       "language": "C",
-      "merge_rate": 88,
-      "median_merge_days": 5.8,
+      "merge_rate": 83,
+      "median_merge_days": 0.2,
       "warnings": [],
-      "score": 41,
+      "score": 44,
       "typos": [
         {
-          "line": 954,
-          "word": "ANS",
-          "fix": "AND"
+          "line": 1215,
+          "word": "WIT",
+          "fix": "WITH"
         }
       ]
     },
     {
-      "repo": "Yuan1z0825/nature-skills",
-      "stars": 58028,
+      "repo": "browserslist/browserslist",
+      "stars": 13596,
+      "language": "JavaScript",
+      "merge_rate": 83,
+      "median_merge_days": 0.5,
+      "warnings": [],
+      "score": 44,
+      "typos": [
+        {
+          "line": 42,
+          "word": "ist",
+          "fix": "is, it, its, it's, sit, list"
+        },
+        {
+          "line": 43,
+          "word": "ist",
+          "fix": "is, it, its, it's, sit, list"
+        }
+      ]
+    },
+    {
+      "repo": "jindongwang/transferlearning",
+      "stars": 14381,
       "language": "Python",
-      "merge_rate": 82,
-      "median_merge_days": 4.5,
+      "merge_rate": 78,
+      "median_merge_days": 0.8,
+      "warnings": [],
+      "score": 42,
+      "typos": [
+        {
+          "line": 261,
+          "word": "bu",
+          "fix": "by, be, but, bug, bun, bud, buy, bum"
+        }
+      ]
+    },
+    {
+      "repo": "ggml-org/whisper.cpp",
+      "stars": 56420,
+      "language": "C++",
+      "merge_rate": 93,
+      "median_merge_days": 5.8,
+      "warnings": [
+        "has AI policy - read CONTRIBUTING"
+      ],
+      "score": 42,
+      "typos": [
+        {
+          "line": 180,
+          "word": "ANE",
+          "fix": "AND, ONE"
+        },
+        {
+          "line": 230,
+          "word": "ANE",
+          "fix": "AND, ONE"
+        },
+        {
+          "line": 489,
+          "word": "cann",
+          "fix": "can"
+        },
+        {
+          "line": 499,
+          "word": "cann",
+          "fix": "can"
+        },
+        {
+          "line": 501,
+          "word": "CANN",
+          "fix": "CAN"
+        },
+        {
+          "line": 516,
+          "word": "CANN",
+          "fix": "CAN"
+        }
+      ]
+    },
+    {
+      "repo": "fastfetch-cli/fastfetch",
+      "stars": 25723,
+      "language": "C",
+      "merge_rate": 68,
+      "median_merge_days": 0.1,
       "warnings": [],
       "score": 39,
       "typos": [
         {
-          "line": 138,
-          "word": "TUST",
-          "fix": "TRUST"
+          "line": 264,
+          "word": "iTerm",
+          "fix": "term, item, intern"
+        }
+      ]
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "stars": 69019,
+      "language": "Python",
+      "merge_rate": 84,
+      "median_merge_days": 6.0,
+      "warnings": [],
+      "score": 39,
+      "typos": [
+        {
+          "line": 108,
+          "word": "Dito",
+          "fix": "Ditto"
+        },
+        {
+          "line": 487,
+          "word": "Dito",
+          "fix": "Ditto"
+        },
+        {
+          "line": 498,
+          "word": "Dito",
+          "fix": "Ditto"
+        },
+        {
+          "line": 501,
+          "word": "Dito",
+          "fix": "Ditto"
         }
       ]
     },
     {
       "repo": "lra/mackup",
-      "stars": 15379,
+      "stars": 15376,
       "language": "Python",
       "merge_rate": 65,
       "median_merge_days": 0.3,
@@ -1198,142 +1228,119 @@
       ]
     },
     {
-      "repo": "axolotl-ai-cloud/axolotl",
-      "stars": 12819,
+      "repo": "Yuan1z0825/nature-skills",
+      "stars": 58148,
       "language": "Python",
-      "merge_rate": 73,
-      "median_merge_days": 7.7,
+      "merge_rate": 81,
+      "median_merge_days": 5.0,
       "warnings": [],
-      "score": 35,
+      "score": 38,
       "typos": [
         {
-          "line": 82,
-          "word": "ND",
-          "fix": "AND, 2ND"
-        },
-        {
-          "line": 107,
-          "word": "Re-use",
-          "fix": "Reuse"
+          "line": 138,
+          "word": "TUST",
+          "fix": "TRUST"
         }
       ]
     },
     {
-      "repo": "x64dbg/x64dbg",
-      "stars": 50678,
-      "language": "C++",
-      "merge_rate": 58,
-      "median_merge_days": 1.0,
-      "warnings": [
-        "has AI policy - read CONTRIBUTING"
-      ],
-      "score": 35,
-      "typos": [
-        {
-          "line": 91,
-          "word": "Artic",
-          "fix": "Arctic"
-        },
-        {
-          "line": 122,
-          "word": "Artic",
-          "fix": "Arctic"
-        }
-      ]
-    },
-    {
-      "repo": "acidanthera/OpenCorePkg",
-      "stars": 15750,
-      "language": "C",
-      "merge_rate": 82,
-      "median_merge_days": 11.8,
+      "repo": "offa/android-foss",
+      "stars": 11965,
+      "language": "Python",
+      "merge_rate": 63,
+      "median_merge_days": 0.3,
       "warnings": [],
-      "score": 34,
+      "score": 37,
       "typos": [
         {
-          "line": 23,
-          "word": "arithmetics",
-          "fix": "arithmetic"
+          "line": 497,
+          "word": "Discreet",
+          "fix": "Discrete"
         },
         {
-          "line": 35,
-          "word": "arithmetics",
-          "fix": "arithmetic"
+          "line": 623,
+          "word": "noice",
+          "fix": "noise, nice, notice"
+        },
+        {
+          "line": 623,
+          "word": "noice",
+          "fix": "noise, nice, notice"
+        },
+        {
+          "line": 898,
+          "word": "seemless",
+          "fix": "seamless"
         }
       ]
     },
     {
-      "repo": "cursor/plugins",
-      "stars": 27301,
+      "repo": "TecharoHQ/anubis",
+      "stars": 25112,
+      "language": "Go",
+      "merge_rate": 60,
+      "median_merge_days": 0.1,
+      "warnings": [],
+      "score": 36,
+      "typos": [
+        {
+          "line": 83,
+          "word": "embeDD",
+          "fix": "embed"
+        }
+      ]
+    },
+    {
+      "repo": "windingwind/zotero-pdf-translate",
+      "stars": 12492,
       "language": "TypeScript",
-      "merge_rate": 54,
-      "median_merge_days": 0.0,
-      "warnings": [],
-      "score": 34,
-      "typos": [
-        {
-          "line": 344,
-          "word": "connexion",
-          "fix": "connection"
-        },
-        {
-          "line": 400,
-          "word": "Parth",
-          "fix": "Path"
-        }
-      ]
-    },
-    {
-      "repo": "doitsujin/dxvk",
-      "stars": 18801,
-      "language": "C++",
-      "merge_rate": 56,
-      "median_merge_days": 0.2,
-      "warnings": [],
-      "score": 34,
-      "typos": [
-        {
-          "line": 95,
-          "word": "seperator",
-          "fix": "separator"
-        }
-      ]
-    },
-    {
-      "repo": "swagger-api/swagger-codegen",
-      "stars": 17808,
-      "language": "Mustache",
-      "merge_rate": 53,
-      "median_merge_days": 0.0,
+      "merge_rate": 67,
+      "median_merge_days": 7.9,
       "warnings": [],
       "score": 33,
       "typos": [
         {
-          "line": 29,
-          "word": "Vertx",
-          "fix": "Vertex"
+          "line": 271,
+          "word": "tanslation",
+          "fix": "translation"
         }
       ]
     },
     {
-      "repo": "gibbok/typescript-book",
-      "stars": 10367,
-      "language": "TypeScript",
-      "merge_rate": 48,
-      "median_merge_days": 0.1,
+      "repo": "egulias/EmailValidator",
+      "stars": 11640,
+      "language": "PHP",
+      "merge_rate": 67,
+      "median_merge_days": 5.9,
+      "warnings": [],
+      "score": 33,
+      "typos": [
+        {
+          "line": 40,
+          "word": "accomodate",
+          "fix": "accommodate"
+        }
+      ]
+    },
+    {
+      "repo": "qishibo/AnotherRedisDesktopManager",
+      "stars": 34890,
+      "language": "JavaScript",
+      "merge_rate": 50,
+      "median_merge_days": 0.4,
       "warnings": [],
       "score": 32,
       "typos": [
         {
-          "line": 3574,
-          "word": "Statics",
-          "fix": "Statistics"
+          "line": 95,
+          "word": "Mointor",
+          "fix": "Monitor"
         }
       ]
     },
     {
       "repo": "baomidou/mybatis-plus",
-      "stars": 17485,
+      "stars": 17484,
       "language": "Java",
       "merge_rate": 50,
       "median_merge_days": 0.6,
@@ -1348,68 +1355,154 @@
       ]
     },
     {
-      "repo": "ccfos/nightingale",
-      "stars": 13599,
-      "language": "Go",
-      "merge_rate": 44,
-      "median_merge_days": 2.1,
+      "repo": "typesense/typesense",
+      "stars": 27287,
+      "language": "C++",
+      "merge_rate": 60,
+      "median_merge_days": 8.9,
+      "warnings": [],
+      "score": 31,
+      "typos": [
+        {
+          "line": 295,
+          "word": "scaleable",
+          "fix": "scalable"
+        }
+      ]
+    },
+    {
+      "repo": "Syllo/nvtop",
+      "stars": 11239,
+      "language": "C",
+      "merge_rate": 58,
+      "median_merge_days": 3.1,
       "warnings": [],
       "score": 30,
       "typos": [
         {
-          "line": 246,
-          "word": "DiDi",
-          "fix": "did"
+          "line": 576,
+          "word": "CANN",
+          "fix": "CAN"
+        },
+        {
+          "line": 578,
+          "word": "CANN",
+          "fix": "CAN"
+        },
+        {
+          "line": 747,
+          "word": "CANN",
+          "fix": "CAN"
         }
       ]
     },
     {
-      "repo": "coollabsio/coolify",
-      "stars": 68604,
-      "language": "PHP",
-      "merge_rate": 78,
-      "median_merge_days": 91.8,
-      "warnings": [
-        "has AI policy - read CONTRIBUTING"
-      ],
-      "score": 27,
+      "repo": "pyecharts/pyecharts",
+      "stars": 15784,
+      "language": "Python",
+      "merge_rate": 55,
+      "median_merge_days": 7.0,
+      "warnings": [],
+      "score": 29,
       "typos": [
         {
-          "line": 170,
-          "word": "Comit",
-          "fix": "Commit"
-        },
-        {
-          "line": 170,
-          "word": "comit",
-          "fix": "commit"
-        },
-        {
-          "line": 221,
-          "word": "Puls",
-          "fix": "Pulse, Plus"
+          "line": 179,
+          "word": "gague",
+          "fix": "gauge"
         }
       ]
     },
     {
-      "repo": "PipedreamHQ/pipedream",
-      "stars": 11814,
-      "language": "JavaScript",
+      "repo": "chatboxai/chatbox",
+      "stars": 42854,
+      "language": "TypeScript",
+      "merge_rate": 50,
+      "median_merge_days": 4.6,
+      "warnings": [],
+      "score": 28,
+      "typos": [
+        {
+          "line": 7,
+          "word": "statics",
+          "fix": "statistics"
+        },
+        {
+          "line": 41,
+          "word": "statics",
+          "fix": "statistics"
+        },
+        {
+          "line": 44,
+          "word": "statics",
+          "fix": "statistics"
+        },
+        {
+          "line": 108,
+          "word": "statics",
+          "fix": "statistics"
+        },
+        {
+          "line": 111,
+          "word": "statics",
+          "fix": "statistics"
+        },
+        {
+          "line": 114,
+          "word": "statics",
+          "fix": "statistics"
+        }
+      ]
+    },
+    {
+      "repo": "owncast/owncast",
+      "stars": 11778,
+      "language": "Go",
+      "merge_rate": 50,
+      "median_merge_days": 7.2,
+      "warnings": [],
+      "score": 28,
+      "typos": [
+        {
+          "line": 140,
+          "word": "suppor",
+          "fix": "support"
+        }
+      ]
+    },
+    {
+      "repo": "anderspitman/awesome-tunneling",
+      "stars": 22162,
+      "language": "Python",
       "merge_rate": 43,
-      "median_merge_days": 3.4,
+      "median_merge_days": 4.7,
       "warnings": [],
       "score": 25,
       "typos": [
         {
-          "line": 86,
-          "word": "re-use",
-          "fix": "reuse"
+          "line": 124,
+          "word": "Livecycle",
+          "fix": "Lifecycle"
+        },
+        {
+          "line": 124,
+          "word": "livecycle",
+          "fix": "lifecycle"
+        },
+        {
+          "line": 149,
+          "word": "Lokal",
+          "fix": "Local"
+        },
+        {
+          "line": 149,
+          "word": "lokal",
+          "fix": "local"
         }
       ]
     },
     {
       "repo": "poteto/hiring-without-whiteboards",
-      "stars": 54541,
+      "stars": 54570,
       "language": "JavaScript",
       "merge_rate": 57,
       "median_merge_days": 12.6,
@@ -1454,86 +1547,18 @@
       ]
     },
     {
-      "repo": "VoltAgent/claude-code-skills",
-      "stars": 38509,
-      "language": "",
-      "merge_rate": 43,
-      "median_merge_days": 4.0,
-      "warnings": [],
-      "score": 25,
-      "typos": [
-        {
-          "line": 208,
-          "word": "TestNG",
-          "fix": "testing"
-        },
-        {
-          "line": 1242,
-          "word": "SOM",
-          "fix": "SOME"
-        },
-        {
-          "line": 1977,
-          "word": "Chisle",
-          "fix": "Chisel"
-        }
-      ]
-    },
-    {
-      "repo": "VoltAgent/awesome-openclaw-skills",
-      "stars": 54412,
-      "language": "",
-      "merge_rate": 53,
-      "median_merge_days": 12.2,
+      "repo": "amark/gun",
+      "stars": 19180,
+      "language": "JavaScript",
+      "merge_rate": 55,
+      "median_merge_days": 29.9,
       "warnings": [],
       "score": 24,
       "typos": [
         {
-          "line": 781,
-          "word": "ceaser",
-          "fix": "caesar"
-        },
-        {
-          "line": 781,
-          "word": "Ceaser",
-          "fix": "Caesar"
-        },
-        {
-          "line": 841,
-          "word": "VOR",
-          "fix": "FOR"
-        }
-      ]
-    },
-    {
-      "repo": "fortra/impacket",
-      "stars": 16406,
-      "language": "Python",
-      "merge_rate": 54,
-      "median_merge_days": 26.0,
-      "warnings": [],
-      "score": 24,
-      "typos": [
-        {
-          "line": 31,
-          "word": "LSAT",
-          "fix": "LAST, SLAT, SAT"
-        }
-      ]
-    },
-    {
-      "repo": "SerenityOS/serenity",
-      "stars": 34105,
-      "language": "C++",
-      "merge_rate": 40,
-      "median_merge_days": 12.0,
-      "warnings": [],
-      "score": 19,
-      "typos": [
-        {
-          "line": 29,
-          "word": "pre-emptive",
-          "fix": "preemptive"
+          "line": 214,
+          "word": "brunch",
+          "fix": "branch"
         }
       ]
     }
